@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* gorizontal center */
+  align-items: center;       /* vertikal center */
+  font-family: sans-serif;
+}
+
+/* umumiy grid */
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 220px); /* kattaroq */
+  gap: 35px;
+}
+
+/* katta kvadrat */
+.card {
+  width: 220px;
+  height: 220px;
+  background: #9b63b5;
+  border-radius: 14px;
+  border: 2px solid #000;
+  position: relative;
+}
+
+/* kichik kvadrat */
+.card span {
+  width: 42px;
+  height: 42px;
+  background: #ff9f1c;
+  border-radius: 7px;
+  border: 2px solid #000;
+  position: absolute;
+}
+
+/* joylashuvlar */
+.top-left span:nth-child(1) { top: 12px; left: 12px; }
+.top-left span:nth-child(2) { top: 12px; left: 65px; }
+.top-left span:nth-child(3) { top: 12px; left: 118px; }
+
+.left-vertical span:nth-child(1) { top: 12px; left: 12px; }
+.left-vertical span:nth-child(2) { top: 65px; left: 12px; }
+.left-vertical span:nth-child(3) { top: 118px; left: 12px; }
+
+.top-long span:nth-child(1) { top: 12px; left: 12px; }
+.top-long span:nth-child(2) { top: 12px; left: 65px; }
+.top-long span:nth-child(3) { top: 12px; left: 118px; }
+.top-long span:nth-child(4) { top: 12px; left: 171px; }
+.top-long .down { top: 65px; left: 12px; }
+
+.spaced span:nth-child(1) { top: 12px; left: 12px; }
+.spaced span:nth-child(2) { top: 12px; left: 90px; }
+.spaced span:nth-child(3) { top: 12px; left: 168px; }
+
+.top-center span:nth-child(1) { top: 12px; left: 55px; }
+.top-center span:nth-child(2) { top: 12px; left: 109px; }
+.top-center span:nth-child(3) { top: 12px; left: 163px; }
+
+.bottom-left span:nth-child(1) { bottom: 12px; left: 12px; }
+.bottom-left span:nth-child(2) { bottom: 12px; left: 65px; }
+.bottom-left span:nth-child(3) { bottom: 12px; left: 118px; }
+
+.middle span:nth-child(1) { top: 90px; left: 30px; }
+.middle span:nth-child(2) { top: 90px; left: 85px; }
+.middle span:nth-child(3) { top: 90px; left: 140px; }
